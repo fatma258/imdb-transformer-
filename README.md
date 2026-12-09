@@ -23,7 +23,7 @@ IMDB film yorumları veri seti üzerinde, Keras ile sıfırdan yazılmış Trans
 - Padding maskesi (attention ve pooling `<PAD>` token'larını yok sayar)
 - Global Average Pooling → Dropout → Dense (sigmoid)
  
-## Ders örneğine göre yapılan düzeltmeler
+## Yapılan düzeltmeler
  
 1. **Tahmin fonksiyonu:** Kullanıcının yazdığı metin, eğitim verisiyle aynı formata çevrilmiyordu. Kelime indekslerine +3 kaydırma, başa `<START>` token'ı, bilinmeyen kelimeler için `<UNK>` ve noktalama temizliği eklendi. Önceden model örneğin `terrible` yerine `understand` kelimesini görüyordu.
 2. **Kararlı eğitim:** Model bazı çalıştırmalarda %50 doğrulukta takılıyordu. Öğrenme oranı 1e-4'e düşürüldü, katman sayısı 2'ye indirildi, epoch 4 yapıldı ve sabit seed eklendi.
