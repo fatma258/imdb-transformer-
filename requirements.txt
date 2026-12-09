@@ -1,0 +1,8 @@
+
+Requirements
+ · TXT
+numpy
+matplotlib
+tensorflow
+keras
+ 
